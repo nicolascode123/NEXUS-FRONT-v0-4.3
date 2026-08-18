@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>NEXUS FRONT — RTS 3D v0.3</title>
+</head>
+<body>
+<div id="app">
+  <canvas id="gl-canvas"></canvas>
+
+  <div id="loading">
+    <h1>Nexus Front</h1>
+    <div class="bar"><span id="loading-bar"></span></div>
+    <div class="sub" id="loading-sub">Generando terreno</div>
+  </div>
+
+  <div class="hud">
+    <div id="title-mark">Nexus Front // v0.3 — Economía</div>
+    <div id="corner-help">WASD mover cámara · Rueda zoom · Click medio rotar<br>Click izq. seleccionar · Arrastrar selección múltiple<br>Click der. mover / atacar / recolectar</div>
+
+    <div id="topbar">
+      <div class="chip minerals"><span class="ico">&#9670;</span><span class="lbl">Minerales</span><span class="val" id="res-minerals">0</span></div>
+      <div class="chip energy"><span class="ico">&#9889;</span><span class="lbl">Energía</span><span class="val" id="res-energy">0</span></div>
+      <div class="chip pop"><span class="ico">&#9679;</span><span class="lbl">Población</span><span class="val" id="res-pop">0 / 0</span></div>
+    </div>
+
+    <div id="hint" style="opacity:0;">Selecciona tus unidades</div>
+    <div id="alerts"></div>
+
+    <div id="bottombar">
+      <div id="unit-panel"><div class="empty">Selecciona una unidad</div></div>
+      <div id="minimap-wrap">
+        <div id="minimap-label">Minimapa</div>
+        <canvas id="minimap" width="176" height="176"></canvas>
+      </div>
+    </div>
+
+    <div id="selection-box"></div>
+  </div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "nexus-front",
+  "version": "0.3.0",
+  "private": true,
+  "description": "NEXUS FRONT — RTS 3D. v0.3: arquitectura modular (ES modules) + economía real.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
